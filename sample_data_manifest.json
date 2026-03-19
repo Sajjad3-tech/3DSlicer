@@ -1,0 +1,8 @@
+{
+  "sample_name": "CTChest",
+  "node_name": "CTChest",
+  "file_name": "CT-chest.nrrd",
+  "uri": "https://github.com/Slicer/SlicerDataStore/releases/download/SHA256/4507b664690840abb6cb9af2d919377ffc4ef75b167cb6fd0f747befdb12e38e",
+  "checksum": "SHA256:4507b664690840abb6cb9af2d919377ffc4ef75b167cb6fd0f747befdb12e38e",
+  "source": "3D Slicer SampleData"
+}

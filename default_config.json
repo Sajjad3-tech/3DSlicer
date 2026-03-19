@@ -1,0 +1,14 @@
+{
+  "sample_name": "CTChest",
+  "segment_name": "HighDensityStructures",
+  "threshold_min": 200,
+  "threshold_max": 3000,
+  "minimum_island_size": 1000,
+  "smoothing_method": "GAUSSIAN",
+  "smoothing_parameter_mm": 1.0,
+  "capture_screenshot": true,
+  "save_stl": true,
+  "save_labelmap": true,
+  "save_segmentation": true,
+  "save_scene_summary_json": true
+}
